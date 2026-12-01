@@ -1,10 +1,18 @@
-<h1>Hi 👋, I go by Xaal</h1>
+# Jihad Zeggai
 
-<h3 align="center">🎓 Software Engineer | 👨‍🎓 DUT in Embedded Software Engineering | 🏀 NBA fan | 🧙 Fantasy enjoyer</h3>
+Full Stack Engineer based in Morocco, leaning frontend. I build product features end to end, from React and Next.js interfaces to Python and FastAPI services.
 
-- 🔭 I’m currently a Frontend Engineer 
-- 🌱 I’m currently improving my skills in: **Frontend Engineering, UI/UX, System Design**  
-- 🚀 I'm passionate about building web apps that are not only functional but also **intuitive, visually appealing, and fun to use**  
-- 💡 My focus is on creating **user-centered designs** and improving **web application experiences**
+### What I'm working on
+- **AI voice agent platform (HolistiCX, ToumAI):** a SaaS where teams design, deploy and analyze AI voice agents. I work on the visual workflow editor, agent export/import with background workers, analytics dashboards, and deployments to phone, WhatsApp and web channels.
+- Owning features from spec to release: scoping, design, implementation, testing and release notes.
 
-<img align="right" alt="GIF" src="https://github.com/xaalofficial/xaalofficial/blob/main/mygif.gif" width="20%"/>
+### Stack
+**Frontend:** TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, React Flow
+**Backend:** Python, FastAPI, Pydantic, SQLModel, PostgreSQL, Celery
+**Cloud & tools:** AWS, GCP, GitLab CI, Git, Figma
+
+### Currently learning
+System design, testing (Pytest, Jest), and building with LLM APIs.
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/jihad-zeggai/)
