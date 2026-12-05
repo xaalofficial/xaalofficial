@@ -6,6 +6,4 @@ Previously at ToumAI, working on a SaaS platform for AI voice agents and custome
 
 Currently learning AI engineering, DevOps and cloud by building projects.
 
-[E-mail](jihad.zeggai1@gmail.com)
-
-[LinkedIn](https://www.linkedin.com/in/jihad-zeggai/)
+[Email](mailto:jihad.zeggai1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jihad-zeggai/)
