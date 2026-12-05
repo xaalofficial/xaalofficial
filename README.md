@@ -1,18 +1,10 @@
 # Jihad Zeggai
 
-Full Stack Engineer based in Morocco, leaning frontend. I build product features end to end, from React and Next.js interfaces to Python and FastAPI services.
+Full stack engineer based in Morocco, building with React, Next.js and TypeScript on the frontend and Python and FastAPI on the backend.
 
-### What I'm working on
-- **AI voice agent platform (HolistiCX, ToumAI):** a SaaS where teams design, deploy and analyze AI voice agents. I work on the visual workflow editor, agent export/import with background workers, analytics dashboards, and deployments to phone, WhatsApp and web channels.
-- Owning features from spec to release: scoping, design, implementation, testing and release notes.
+Previously at ToumAI, working on a SaaS platform for AI voice agents and customer experience analytics.
 
-### Stack
-**Frontend:** TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, React Flow
-**Backend:** Python, FastAPI, Pydantic, SQLModel, PostgreSQL, Celery
-**Cloud & tools:** AWS, GCP, GitLab CI, Git, Figma
+Currently learning AI engineering, DevOps and cloud by building projects.
 
-### Currently learning
-System design, testing (Pytest, Jest), and building with LLM APIs.
-
-### Contact
+[E-mail](jihad.zeggai1@gmail.com)
 [LinkedIn](https://www.linkedin.com/in/jihad-zeggai/)
